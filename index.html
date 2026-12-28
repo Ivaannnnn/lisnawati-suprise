@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fff4f5">
+    <title>A Little Surprise for Lisnawati ♡</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="floating-hearts"></div>
+
+    <main class="app-shell">
+
+        <!-- WELCOME SCREEN -->
+        <section class="screen active" id="welcome-screen">
+
+            <div class="eyebrow">A TINY SURPRISE, MADE WITH LOVE</div>
+
+            <div class="envelope">💌</div>
+
+            <p class="script">For someone special</p>
+
+            <h1>Lisnawati Watthana</h1>
+
+            <p class="intro">
+                A little journey is waiting for you.
+                Collect five hearts and discover
+                the surprise waiting at the end.
+            </p>
+
+            <button class="primary-btn" id="start-btn">
+                Start Our Little Journey ♡
+            </button>
+
+            <p class="tiny-note">Made especially for you · with love</p>
+
+        </section>
+
+
+        <!-- GAME SCREEN -->
+        <section class="screen" id="game-screen">
+
+            <div class="topline">
+                <span>THE LITTLE LOVE QUEST</span>
+                <span id="progress-label">1 of 5</span>
+            </div>
+
+            <div class="progress-track">
+                <div class="progress-fill" id="progress-fill"></div>
+            </div>
+
+            <p class="script">A little question for you...</p>
+
+            <div class="heart-count" id="heart-count">
+                ♡ ♡ ♡ ♡ ♡
+            </div>
+
+            <h2 id="question-title">A sweet little question</h2>
+
+            <p class="question" id="question-text"></p>
+
+            <div class="answers" id="answers"></div>
+
+            <p class="feedback" id="feedback"></p>
+
+            <button class="text-btn" id="next-btn" hidden>
+                Next Little Question →
+            </button>
+
+        </section>
+
+
+        <!-- GIFT SCREEN -->
+        <section class="screen" id="gift-screen">
+
+            <div class="sparkle">✧ ♡ ✧</div>
+
+            <p class="script">You did it!</p>
+
+            <h2>
+                Five Little Hearts,<br>
+                Collected With Love.
+            </h2>
+
+            <button class="gift" id="gift-box" aria-label="Open the gift">
+                🎁
+            </button>
+
+            <p class="intro">
+                A little gift is waiting just for you.
+                Tap the box and see what happens...
+            </p>
+
+            <button class="primary-btn" id="open-gift-btn">
+                Open Your Gift ♡
+            </button>
+
+            <p class="tiny-note">The best surprises are made with care.</p>
+
+        </section>
+
+
+        <!-- SURPRISE REVEAL SCREEN -->
+        <section class="screen" id="reveal-screen">
+
+            <div class="reveal-hearts">♡ ♥ ♡</div>
+
+            <p class="script">Surprise, Lisnawati!</p>
+
+            <h2>A Little Gift From My Heart</h2>
+
+            <div class="letter">
+
+                You found all five hearts!
+
+                I hope this small surprise makes you smile.
+
+                I made this little journey just to remind you
+                that you are someone special.
+
+                And now, there is one more thing waiting for you... ♡
+
+            </div>
+
+            <div class="reveal-flower">
+                🌷 ✨ 💗
+            </div>
+
+            <button class="primary-btn" id="open-book-btn">
+                Open Your Special Book ↗
+            </button>
+
+            <p class="tiny-note">
+                Take your time and enjoy every page.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>made with ♡</footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
